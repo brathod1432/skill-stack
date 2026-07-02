@@ -1,0 +1,39 @@
+{
+  "name": "trinity-coordinator",
+  "title": "Trinity Coordinator",
+  "category": "agent-workflow",
+  "status": "ready",
+  "license": "MIT",
+  "source_relative_path": "trinity-coordinator",
+  "default_mode": "auto",
+  "risk_categories": [
+    "agent_coordination",
+    "filesystem",
+    "commands",
+    "network",
+    "secrets",
+    "security_review",
+    "code_modification"
+  ],
+  "capabilities": [
+    "single-prompt multi-lane coordination",
+    "coordinator-led task decomposition",
+    "builder and reviewer split for coding tasks",
+    "analyst and operator split for general technical tasks",
+    "security-sensitive dual review",
+    "testing and QA lane selection",
+    "conflict resolution",
+    "safe modification planning",
+    "coordinated final reporting"
+  ],
+  "requires_user_approval_for": [
+    "network access",
+    "package installation",
+    "destructive operations",
+    "reading secrets",
+    "cloud or account actions",
+    "deployment actions",
+    "cross-workspace file access",
+    "real external sub-agent invocation when not already allowed"
+  ]
+}

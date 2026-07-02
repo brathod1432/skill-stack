@@ -1,0 +1,31 @@
+{
+  "name": "database-engineer",
+  "title": "Database Engineer",
+  "category": "developer-engineering",
+  "status": "ready",
+  "license": "MIT",
+  "source_relative_path": "database-engineer",
+  "default_mode": "local-first",
+  "risk_categories": [
+    "database",
+    "data-loss",
+    "SQL injection",
+    "migrations",
+    "secrets"
+  ],
+  "capabilities": [
+    "schema design",
+    "migration planning",
+    "query optimization",
+    "transaction design",
+    "data integrity review"
+  ],
+  "requires_user_approval_for": [
+    "network access",
+    "package installation",
+    "destructive operations",
+    "cross-workspace file access",
+    "secret, token, cookie, credential, or browser profile access",
+    "side-effecting account or production actions"
+  ]
+}

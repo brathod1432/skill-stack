@@ -1,0 +1,31 @@
+{
+  "name": "skill-auditor",
+  "title": "Skill Auditor",
+  "category": "developer-engineering",
+  "status": "ready",
+  "license": "MIT",
+  "source_relative_path": "skill-auditor",
+  "default_mode": "local-first",
+  "risk_categories": [
+    "filesystem",
+    "scripts",
+    "network",
+    "secrets",
+    "metadata"
+  ],
+  "capabilities": [
+    "static skill inspection",
+    "metadata validation",
+    "safety review",
+    "trigger quality review",
+    "verdict reporting"
+  ],
+  "requires_user_approval_for": [
+    "network access",
+    "package installation",
+    "destructive operations",
+    "cross-workspace file access",
+    "secret, token, cookie, credential, or browser profile access",
+    "side-effecting account or production actions"
+  ]
+}

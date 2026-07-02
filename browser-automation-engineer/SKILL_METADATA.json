@@ -1,0 +1,31 @@
+{
+  "name": "browser-automation-engineer",
+  "title": "Browser Automation Engineer",
+  "category": "developer-engineering",
+  "status": "ready",
+  "license": "MIT",
+  "source_relative_path": "browser-automation-engineer",
+  "default_mode": "local-first",
+  "risk_categories": [
+    "browser",
+    "network",
+    "credentials",
+    "screenshots",
+    "account-actions"
+  ],
+  "capabilities": [
+    "local browser testing",
+    "UI debugging",
+    "screenshot workflows",
+    "selector strategy",
+    "browser automation review"
+  ],
+  "requires_user_approval_for": [
+    "network access",
+    "package installation",
+    "destructive operations",
+    "cross-workspace file access",
+    "secret, token, cookie, credential, or browser profile access",
+    "side-effecting account or production actions"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "runtime-parity-engineer",
+  "title": "Runtime Parity Engineer",
+  "category": "engineering",
+  "status": "ready",
+  "license": "MIT",
+  "source_relative_path": "runtime-parity-engineer",
+  "default_mode": "audit",
+  "risk_categories": [
+    "filesystem",
+    "commands",
+    "network",
+    "secrets",
+    "configuration",
+    "deployment",
+    "dependencies"
+  ],
+  "capabilities": [
+    "runtime parity audit",
+    "dev VM alignment",
+    "deployment readiness review",
+    "environment variable documentation",
+    "startup command review",
+    "port and health check review",
+    "dependency declaration inspection",
+    "Docker and devcontainer review",
+    "local smoke test planning"
+  ],
+  "requires_user_approval_for": [
+    "network access",
+    "package installation",
+    "destructive operations",
+    "reading secret values",
+    "cloud or hosted runtime changes",
+    "deployment actions",
+    "cross-workspace file access",
+    "CI secret or production configuration changes"
+  ]
+}
